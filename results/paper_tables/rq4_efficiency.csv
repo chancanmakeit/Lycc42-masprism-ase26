@@ -1,0 +1,3 @@
+method,model,latency_seconds,input_tokens,output_tokens,scope
+MASPrism,Qwen-0.6B,2.66,7066,0,Who&When-HC
+A2P,GLM-5.1,17.82,17748,620,Who&When-HC

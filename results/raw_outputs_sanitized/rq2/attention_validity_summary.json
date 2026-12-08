@@ -1,0 +1,66 @@
+[
+  {
+    "adjacent_mean_weight": {
+      "mean": 0.006000077661431065,
+      "median": 0.0034082500000000003
+    },
+    "gold_vs_adjacent": {
+      "mean_diff": 0.005236477312390925,
+      "median_diff": 0.00192175,
+      "n": 191,
+      "p_value": 1.8983513309711006e-09,
+      "win_rate": 0.6858638743455497
+    },
+    "gold_vs_random": {
+      "mean_diff": 0.005151584920634921,
+      "median_diff": 0.0018054000000000002,
+      "n": 189,
+      "p_value": 9.817177554826282e-09,
+      "win_rate": 0.6402116402116402
+    },
+    "gold_weight": {
+      "mean": 0.01123655497382199,
+      "median": 0.006262
+    },
+    "num_symptom_chains": 191,
+    "processed_samples": 55,
+    "random_mean_weight": {
+      "mean": 0.0057500605820105825,
+      "median": 0.0043566
+    },
+    "skipped_samples": 3,
+    "subset": "Hand-Crafted"
+  },
+  {
+    "adjacent_mean_weight": {
+      "mean": 0.022886016548463357,
+      "median": 0.0217305
+    },
+    "gold_vs_adjacent": {
+      "mean_diff": 0.0073228203309692675,
+      "median_diff": 0.005738,
+      "n": 141,
+      "p_value": 3.3098654655101146e-05,
+      "win_rate": 0.6028368794326241
+    },
+    "gold_vs_random": {
+      "mean_diff": 0.0037441736434108528,
+      "median_diff": 0.0019902,
+      "n": 86,
+      "p_value": 0.04977451843789503,
+      "win_rate": 0.5581395348837209
+    },
+    "gold_weight": {
+      "mean": 0.03392375471698113,
+      "median": 0.028862
+    },
+    "num_symptom_chains": 159,
+    "processed_samples": 126,
+    "random_mean_weight": {
+      "mean": 0.02283903565891473,
+      "median": 0.020500249999999998
+    },
+    "skipped_samples": 0,
+    "subset": "Algorithm-Generated"
+  }
+]

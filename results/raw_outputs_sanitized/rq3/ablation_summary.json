@@ -1,0 +1,168 @@
+{
+  "paper_table_values": [
+    {
+      "ag_top1_percent": 36.51,
+      "gaia_location_accuracy": 0.591,
+      "hc_top1_percent": 27.59,
+      "swe_location_accuracy": 0.451,
+      "variant": "MASPrism"
+    },
+    {
+      "ag_top1_percent": 33.33,
+      "gaia_location_accuracy": 0.511,
+      "hc_top1_percent": 5.17,
+      "swe_location_accuracy": 0.381,
+      "variant": "w/o Diagnosis"
+    },
+    {
+      "ag_top1_percent": 35.71,
+      "gaia_location_accuracy": 0.575,
+      "hc_top1_percent": 5.17,
+      "swe_location_accuracy": 0.397,
+      "variant": "w/o Prompt Restoration"
+    },
+    {
+      "ag_top1_percent": 33.33,
+      "gaia_location_accuracy": 0.222,
+      "hc_top1_percent": 6.9,
+      "swe_location_accuracy": 0.384,
+      "variant": "w/o Filtering"
+    }
+  ],
+  "trail": [
+    {
+      "duration_sec": 2079.71,
+      "failures": 0,
+      "joint_accuracy": 0.04273399014778325,
+      "location_accuracy": 0.5748665845648604,
+      "oom": 0,
+      "split": "GAIA",
+      "success": 117,
+      "total": 117,
+      "variant": "without_prompt_restoration",
+      "weighted_f1": 0.1328686118697292
+    },
+    {
+      "duration_sec": 1217.4,
+      "failures": 0,
+      "joint_accuracy": 0.0,
+      "location_accuracy": 0.39744565470371923,
+      "oom": 0,
+      "split": "SWE-bench",
+      "success": 31,
+      "total": 31,
+      "variant": "without_prompt_restoration",
+      "weighted_f1": 0.14656426011264723
+    },
+    {
+      "duration_sec": 1791.52,
+      "failures": 0,
+      "joint_accuracy": 0.04216559302766199,
+      "location_accuracy": 0.5862889983579639,
+      "oom": 0,
+      "split": "GAIA",
+      "success": 117,
+      "total": 117,
+      "variant": "without_diagnosis",
+      "weighted_f1": 0.12793853696566543
+    },
+    {
+      "duration_sec": 799.86,
+      "failures": 0,
+      "joint_accuracy": 0.0,
+      "location_accuracy": 0.3807522226877066,
+      "oom": 0,
+      "split": "SWE-bench",
+      "success": 31,
+      "total": 31,
+      "variant": "without_diagnosis",
+      "weighted_f1": 0.145942140296979
+    },
+    {
+      "duration_sec": 2174.04,
+      "failures": 0,
+      "joint_accuracy": 0.040599343185550085,
+      "location_accuracy": 0.5908764367816091,
+      "oom": 0,
+      "split": "GAIA",
+      "success": 117,
+      "total": 117,
+      "variant": "without_filtering",
+      "weighted_f1": 0.13779964042694384
+    },
+    {
+      "duration_sec": 1658.51,
+      "failures": 0,
+      "joint_accuracy": 0.0,
+      "location_accuracy": 0.39685216217474284,
+      "oom": 0,
+      "split": "SWE-bench",
+      "success": 31,
+      "total": 31,
+      "variant": "without_filtering",
+      "weighted_f1": 0.15968379446640318
+    }
+  ],
+  "whowhen": {
+    "full_pipeline": [
+      {
+        "benchmark": "Who&When",
+        "eval_duration_sec": 367.13,
+        "model": "Qwen3-0.6B",
+        "split": "Hand-Crafted",
+        "top1_accuracy_percent": 27.59,
+        "top1_count": 16,
+        "top3_accuracy_percent": 31.03,
+        "top5_accuracy_percent": 31.03,
+        "total_samples": 58
+      },
+      {
+        "benchmark": "Who&When",
+        "eval_duration_sec": 377.28,
+        "model": "Qwen3-0.6B",
+        "split": "Algorithm-Generated",
+        "top1_accuracy_percent": 36.51,
+        "top1_count": 46,
+        "top3_accuracy_percent": 63.49,
+        "top5_accuracy_percent": 76.19,
+        "total_samples": 126
+      }
+    ],
+    "without_diagnosis": [
+      {
+        "source": "frozen-rq3-without-diagnosis-hc",
+        "split": "Hand-Crafted",
+        "top1_accuracy_percent": 5.17
+      },
+      {
+        "source": "frozen-rq3-without-diagnosis-ag",
+        "split": "Algorithm-Generated",
+        "top1_accuracy_percent": 33.33
+      }
+    ],
+    "without_filtering": [
+      {
+        "benchmark": "Who&When",
+        "eval_duration_sec": 432.46,
+        "model": "Qwen3-0.6B",
+        "split": "Hand-Crafted",
+        "top1_accuracy_percent": 8.51,
+        "top1_count": 4,
+        "top3_accuracy_percent": 19.15,
+        "top5_accuracy_percent": 34.04,
+        "total_samples": 47
+      },
+      {
+        "benchmark": "Who&When",
+        "eval_duration_sec": 91.28,
+        "model": "Qwen3-0.6B",
+        "split": "Algorithm-Generated",
+        "top1_accuracy_percent": 33.33,
+        "top1_count": 42,
+        "top3_accuracy_percent": 65.87,
+        "top5_accuracy_percent": 77.78,
+        "total_samples": 126
+      }
+    ]
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "ag": {
+    "anchors": {
+      "top1": {
+        "eligible_traces": 54,
+        "gold_attention_raw": {
+          "mean": 0.04890237031159578,
+          "median": 0.02397918701171875,
+          "n": 54
+        },
+        "gold_attention_share": {
+          "mean": 0.4869687371351328,
+          "median": 0.28010235091692315,
+          "n": 54
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 24,
+            "2": 12,
+            "3-5": 15,
+            "6-10": 3,
+            ">10": 0
+          },
+          "mean": 2.259259259259259,
+          "median": 2.0,
+          "n": 54,
+          "top1": 0.4444444444444444,
+          "top3": 0.8148148148148148,
+          "top5": 0.9444444444444444
+        },
+        "skipped_no_downstream_anchor": 71
+      },
+      "top10": {
+        "eligible_traces": 124,
+        "gold_attention_raw": {
+          "mean": 0.23298372376349666,
+          "median": 0.2156200408935547,
+          "n": 124
+        },
+        "gold_attention_share": {
+          "mean": 0.2709146834161428,
+          "median": 0.2777094749228326,
+          "n": 124
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 74,
+            "2": 15,
+            "3-5": 21,
+            "6-10": 14,
+            ">10": 0
+          },
+          "mean": 2.346774193548387,
+          "median": 1.0,
+          "n": 124,
+          "top1": 0.5967741935483871,
+          "top3": 0.782258064516129,
+          "top5": 0.8870967741935484
+        },
+        "skipped_no_downstream_anchor": 1
+      },
+      "top3": {
+        "eligible_traces": 95,
+        "gold_attention_raw": {
+          "mean": 0.09359656886050575,
+          "median": 0.057769775390625,
+          "n": 95
+        },
+        "gold_attention_share": {
+          "mean": 0.3207936884096747,
+          "median": 0.2763607935111893,
+          "n": 95
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 38,
+            "2": 22,
+            "3-5": 30,
+            "6-10": 5,
+            ">10": 0
+          },
+          "mean": 2.3789473684210525,
+          "median": 2,
+          "n": 95,
+          "top1": 0.4,
+          "top3": 0.7894736842105263,
+          "top5": 0.9473684210526315
+        },
+        "skipped_no_downstream_anchor": 30
+      },
+      "top5": {
+        "eligible_traces": 111,
+        "gold_attention_raw": {
+          "mean": 0.14203098228385858,
+          "median": 0.11688232421875,
+          "n": 111
+        },
+        "gold_attention_share": {
+          "mean": 0.3074024601697599,
+          "median": 0.30165738129093916,
+          "n": 111
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 57,
+            "2": 15,
+            "3-5": 35,
+            "6-10": 4,
+            ">10": 0
+          },
+          "mean": 2.27027027027027,
+          "median": 1,
+          "n": 111,
+          "top1": 0.5135135135135135,
+          "top3": 0.7387387387387387,
+          "top5": 0.963963963963964
+        },
+        "skipped_no_downstream_anchor": 14
+      }
+    },
+    "dataset": "who_when",
+    "subset": "ag"
+  },
+  "gaia": {
+    "anchors": {
+      "top1": {
+        "best_gt_rank": {
+          "anyhit_top1": 0.6607142857142857,
+          "anyhit_top10": 1.0,
+          "anyhit_top3": 0.6964285714285714,
+          "anyhit_top5": 1.0,
+          "buckets": {
+            "1": 37,
+            "2": 2,
+            "3-5": 17,
+            "6-10": 0,
+            ">10": 0
+          },
+          "mean": 1.9464285714285714,
+          "median": 1.0,
+          "n": 56
+        },
+        "gt_attention_share": {
+          "mean": 0.6028773814861094,
+          "median": 0.8062783966309415,
+          "n": 56
+        },
+        "mean_gt_rank": {
+          "mean": 2.7648809523809526,
+          "median": 2.5,
+          "n": 56
+        },
+        "traces": 56
+      },
+      "top10": {
+        "best_gt_rank": {
+          "anyhit_top1": 0.75,
+          "anyhit_top10": 1.0,
+          "anyhit_top3": 1.0,
+          "anyhit_top5": 1.0,
+          "buckets": {
+            "1": 42,
+            "2": 11,
+            "3-5": 3,
+            "6-10": 0,
+            ">10": 0
+          },
+          "mean": 1.3035714285714286,
+          "median": 1.0,
+          "n": 56
+        },
+        "gt_attention_share": {
+          "mean": 0.5941303407689595,
+          "median": 0.5041593978590106,
+          "n": 56
+        },
+        "mean_gt_rank": {
+          "mean": 1.806547619047619,
+          "median": 1.5,
+          "n": 56
+        },
+        "traces": 56
+      },
+      "top3": {
+        "best_gt_rank": {
+          "anyhit_top1": 0.6607142857142857,
+          "anyhit_top10": 1.0,
+          "anyhit_top3": 0.9642857142857143,
+          "anyhit_top5": 1.0,
+          "buckets": {
+            "1": 37,
+            "2": 15,
+            "3-5": 4,
+            "6-10": 0,
+            ">10": 0
+          },
+          "mean": 1.4464285714285714,
+          "median": 1.0,
+          "n": 56
+        },
+        "gt_attention_share": {
+          "mean": 0.582638163428748,
+          "median": 0.4946315061064058,
+          "n": 56
+        },
+        "mean_gt_rank": {
+          "mean": 1.9761904761904763,
+          "median": 1.5,
+          "n": 56
+        },
+        "traces": 56
+      },
+      "top5": {
+        "best_gt_rank": {
+          "anyhit_top1": 0.5892857142857143,
+          "anyhit_top10": 1.0,
+          "anyhit_top3": 1.0,
+          "anyhit_top5": 1.0,
+          "buckets": {
+            "1": 33,
+            "2": 20,
+            "3-5": 3,
+            "6-10": 0,
+            ">10": 0
+          },
+          "mean": 1.4642857142857142,
+          "median": 1.0,
+          "n": 56
+        },
+        "gt_attention_share": {
+          "mean": 0.5748054913471423,
+          "median": 0.4921282026662873,
+          "n": 56
+        },
+        "mean_gt_rank": {
+          "mean": 1.949404761904762,
+          "median": 2.0,
+          "n": 56
+        },
+        "traces": 56
+      }
+    },
+    "dataset": "trail",
+    "subset": "gaia"
+  },
+  "hc": {
+    "anchors": {
+      "top1": {
+        "eligible_traces": 9,
+        "gold_attention_raw": {
+          "mean": 0.03475051456027561,
+          "median": 0.01152801513671875,
+          "n": 9
+        },
+        "gold_attention_share": {
+          "mean": 0.12145308234786291,
+          "median": 0.04007439356316657,
+          "n": 9
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 2,
+            "2": 0,
+            "3-5": 2,
+            "6-10": 2,
+            ">10": 3
+          },
+          "mean": 9.11111111111111,
+          "median": 9,
+          "n": 9,
+          "top1": 0.2222222222222222,
+          "top3": 0.3333333333333333,
+          "top5": 0.4444444444444444
+        },
+        "skipped_no_downstream_anchor": 39
+      },
+      "top10": {
+        "eligible_traces": 39,
+        "gold_attention_raw": {
+          "mean": 0.1081086672269381,
+          "median": 0.085906982421875,
+          "n": 39
+        },
+        "gold_attention_share": {
+          "mean": 0.12716979450750424,
+          "median": 0.10074309730442038,
+          "n": 39
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 14,
+            "2": 5,
+            "3-5": 5,
+            "6-10": 6,
+            ">10": 9
+          },
+          "mean": 7.282051282051282,
+          "median": 3,
+          "n": 39,
+          "top1": 0.358974358974359,
+          "top3": 0.5384615384615384,
+          "top5": 0.6153846153846154
+        },
+        "skipped_no_downstream_anchor": 9
+      },
+      "top3": {
+        "eligible_traces": 26,
+        "gold_attention_raw": {
+          "mean": 0.03495907783508301,
+          "median": 0.01613616943359375,
+          "n": 26
+        },
+        "gold_attention_share": {
+          "mean": 0.1134872344450743,
+          "median": 0.09116691999722012,
+          "n": 26
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 3,
+            "2": 2,
+            "3-5": 11,
+            "6-10": 5,
+            ">10": 5
+          },
+          "mean": 8.807692307692308,
+          "median": 4.0,
+          "n": 26,
+          "top1": 0.11538461538461539,
+          "top3": 0.38461538461538464,
+          "top5": 0.6153846153846154
+        },
+        "skipped_no_downstream_anchor": 22
+      },
+      "top5": {
+        "eligible_traces": 34,
+        "gold_attention_raw": {
+          "mean": 0.053914848495932186,
+          "median": 0.038944244384765625,
+          "n": 34
+        },
+        "gold_attention_share": {
+          "mean": 0.12015050187712596,
+          "median": 0.11114166990407978,
+          "n": 34
+        },
+        "gold_rank": {
+          "buckets": {
+            "1": 4,
+            "2": 3,
+            "3-5": 15,
+            "6-10": 5,
+            ">10": 7
+          },
+          "mean": 7.352941176470588,
+          "median": 4.0,
+          "n": 34,
+          "top1": 0.11764705882352941,
+          "top3": 0.47058823529411764,
+          "top5": 0.6470588235294118
+        },
+        "skipped_no_downstream_anchor": 14
+      }
+    },
+    "dataset": "who_when",
+    "subset": "hc"
+  }
+}

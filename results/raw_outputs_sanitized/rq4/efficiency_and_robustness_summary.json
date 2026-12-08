@@ -1,0 +1,69 @@
+{
+  "efficiency": {
+    "paper_table_values": [
+      {
+        "input_tokens": 7066,
+        "latency_seconds": 2.66,
+        "method": "MASPrism",
+        "model": "Qwen-0.6B",
+        "output_tokens": 0
+      },
+      {
+        "input_tokens": 17748,
+        "latency_seconds": 17.82,
+        "method": "A2P",
+        "model": "GLM-5.1",
+        "output_tokens": 620
+      }
+    ],
+    "masprism_hc_run": {
+      "benchmark": "Who&When",
+      "eval_duration_sec": 152.41,
+      "model": "Qwen3-0.6B",
+      "split": "Hand-Crafted",
+      "top1_accuracy_percent": 27.59,
+      "top1_count": 16,
+      "top3_accuracy_percent": 31.03,
+      "top5_accuracy_percent": 31.03,
+      "total_samples": 58
+    }
+  },
+  "robustness_table_values": [
+    {
+      "ag_count": 44,
+      "gaia_location_accuracy": 0.591,
+      "hc_count": 16,
+      "model": "Qwen3-0.6B",
+      "params": "0.6B",
+      "swe_bench_location_accuracy": 0.451
+    },
+    {
+      "ag_count": 42,
+      "gaia_location_accuracy": 0.621,
+      "hc_count": 13,
+      "model": "Qwen3-1.7B",
+      "params": "1.7B",
+      "swe_bench_location_accuracy": 0.482
+    },
+    {
+      "ag_count": 47,
+      "gaia_location_accuracy": 0.66,
+      "hc_count": 11,
+      "model": "Llama-3.2-1B",
+      "params": "1B",
+      "swe_bench_location_accuracy": 0.489
+    },
+    {
+      "ag_count": 50,
+      "gaia_location_accuracy": 0.643,
+      "hc_count": 12,
+      "model": "Llama-3.2-3B",
+      "params": "3B",
+      "swe_bench_location_accuracy": 0.512
+    }
+  ],
+  "source_summary_tables": {
+    "llama_full_coverage_source": "See results/raw_outputs_sanitized/manifest.csv for the curated source record.",
+    "qwen_full_coverage_source": "See results/raw_outputs_sanitized/manifest.csv for the curated source record."
+  }
+}

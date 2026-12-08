@@ -1,0 +1,5 @@
+variant,hc_top1_percent,ag_top1_percent,gaia_location_accuracy,swe_location_accuracy
+MASPrism,27.59,36.51,0.591,0.451
+w/o Diagnosis,5.17,33.33,0.511,0.381
+w/o Prompt Restoration,5.17,35.71,0.575,0.397
+w/o Filtering,6.90,33.33,0.222,0.384

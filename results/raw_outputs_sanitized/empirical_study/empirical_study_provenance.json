@@ -1,0 +1,19 @@
+{
+  "design_note_source": "source-workspace/workspace/paper-workspace/evaluation_rq_design_20260411.md",
+  "excluded_fields": [
+    "raw trace text",
+    "reconstructed prompts",
+    "token-level tensors",
+    "model checkpoints"
+  ],
+  "included_outputs": [
+    "summary.json",
+    "hc_per_trace.csv",
+    "ag_per_trace.csv",
+    "gaia_per_trace.csv"
+  ],
+  "local_source_dir": "source-workspace/code/mace/result/from_514/prefill_obs2_nll_anchor_attention_20260414",
+  "paper_link": "Background empirical motivation and RQ2 signal-validity setup.",
+  "remote_source_dir": "remote-source/prefill_obs2_nll_anchor_attention_20260414",
+  "scope": "Prefill-stage observation statistics for NLL anchors and backward attention."
+}

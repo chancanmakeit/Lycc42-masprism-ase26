@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+logs/
+tmp/
+*.log
+*.tar
+*.tar.gz
+*.zip
+data/raw/
+data/local/
+models/
+outputs/
+results/runs/

@@ -1,0 +1,35 @@
+[
+  {
+    "benchmark": "Who&When",
+    "eval_duration_sec": 367.13,
+    "model": "Qwen3-0.6B",
+    "split": "Hand-Crafted",
+    "top1_accuracy_percent": 27.59,
+    "top1_count": 16,
+    "top3_accuracy_percent": 31.03,
+    "top5_accuracy_percent": 31.03,
+    "total_samples": 58
+  },
+  {
+    "benchmark": "Who&When",
+    "eval_duration_sec": 377.28,
+    "model": "Qwen3-0.6B",
+    "split": "Algorithm-Generated",
+    "top1_accuracy_percent": 36.51,
+    "top1_count": 46,
+    "top3_accuracy_percent": 63.49,
+    "top5_accuracy_percent": 76.19,
+    "total_samples": 126
+  },
+  {
+    "benchmark": "TRAIL",
+    "gaia_joint_accuracy": 0.04875768388699424,
+    "gaia_location_accuracy": 0.5908969622331691,
+    "gaia_weighted_f1": 0.13801932070514386,
+    "label": "MASPrism",
+    "model": "Qwen3-0.6B",
+    "swe_bench_joint_accuracy": 0.0,
+    "swe_bench_location_accuracy": 0.45055625378206027,
+    "swe_bench_weighted_f1": 0.18033095936321744
+  }
+]
